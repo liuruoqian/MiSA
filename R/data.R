@@ -49,3 +49,10 @@
 #' head(example_image)
 "example_image"
 
+#' Example observation window
+#'
+#' An example observation window used in real data application.
+#'
+#' @format An object of class \code{"owin"}.
+#' @source Derived from data described in Grodner et al. (2024), \url{https://doi.org/10.1101/2024.07.24.604873}.
+"example_window"
