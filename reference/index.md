@@ -18,6 +18,8 @@
   : Estimate d-curves from L-function estimates for two groups
 - [`example_image`](https://liuruoqian.github.io/MiSA/reference/example_image.md)
   : Example image for preprocessing
+- [`example_window`](https://liuruoqian.github.io/MiSA/reference/example_window.md)
+  : Example observation window
 - [`healthImg.list`](https://liuruoqian.github.io/MiSA/reference/healthImg.list.md)
   : Sample image-based spatial microbiome data for the health group
 - [`kde_est()`](https://liuruoqian.github.io/MiSA/reference/kde_est.md)
